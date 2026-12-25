@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Smart Utility Bill &amp; Load-Shedding Telemetry Analyzer/Smart Utility Bill &amp; Load-Shedding Telemetry Analyzer.vcxproj" />
+</Solution>
